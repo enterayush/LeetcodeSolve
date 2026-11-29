@@ -583,6 +583,7 @@ Leetcode Solutions
 | [0128-longest-consecutive-sequence](https://github.com/enterayush/LeetcodeSolve/tree/master/0128-longest-consecutive-sequence) |
 | [0547-number-of-provinces](https://github.com/enterayush/LeetcodeSolve/tree/master/0547-number-of-provinces) |
 | [1267-count-servers-that-communicate](https://github.com/enterayush/LeetcodeSolve/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/enterayush/LeetcodeSolve/tree/master/2076-process-restricted-friend-requests) |
 ## Binary Tree
 |  |
 | ------- |
@@ -708,6 +709,7 @@ Leetcode Solutions
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/enterayush/LeetcodeSolve/tree/master/0547-number-of-provinces) |
+| [2076-process-restricted-friend-requests](https://github.com/enterayush/LeetcodeSolve/tree/master/2076-process-restricted-friend-requests) |
 ## Linked List
 |  |
 | ------- |
