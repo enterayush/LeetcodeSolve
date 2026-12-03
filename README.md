@@ -48,6 +48,7 @@ Leetcode Solutions
 | [0240-search-a-2d-matrix-ii](https://github.com/enterayush/LeetcodeSolve/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/enterayush/LeetcodeSolve/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/enterayush/LeetcodeSolve/tree/master/0283-move-zeroes) |
+| [0300-longest-increasing-subsequence](https://github.com/enterayush/LeetcodeSolve/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/enterayush/LeetcodeSolve/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/enterayush/LeetcodeSolve/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0384-shuffle-an-array](https://github.com/enterayush/LeetcodeSolve/tree/master/0384-shuffle-an-array) |
@@ -147,6 +148,7 @@ Leetcode Solutions
 | [0240-search-a-2d-matrix-ii](https://github.com/enterayush/LeetcodeSolve/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/enterayush/LeetcodeSolve/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/enterayush/LeetcodeSolve/tree/master/0278-first-bad-version) |
+| [0300-longest-increasing-subsequence](https://github.com/enterayush/LeetcodeSolve/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/enterayush/LeetcodeSolve/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/enterayush/LeetcodeSolve/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/enterayush/LeetcodeSolve/tree/master/0410-split-array-largest-sum) |
@@ -489,6 +491,7 @@ Leetcode Solutions
 | [0124-binary-tree-maximum-path-sum](https://github.com/enterayush/LeetcodeSolve/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/enterayush/LeetcodeSolve/tree/master/0131-palindrome-partitioning) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/enterayush/LeetcodeSolve/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0300-longest-increasing-subsequence](https://github.com/enterayush/LeetcodeSolve/tree/master/0300-longest-increasing-subsequence) |
 | [0392-is-subsequence](https://github.com/enterayush/LeetcodeSolve/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/enterayush/LeetcodeSolve/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/enterayush/LeetcodeSolve/tree/master/0435-non-overlapping-intervals) |
@@ -817,4 +820,8 @@ Leetcode Solutions
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/enterayush/LeetcodeSolve/tree/master/1352-product-of-the-last-k-numbers) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/enterayush/LeetcodeSolve/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
