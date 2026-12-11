@@ -210,6 +210,7 @@ Leetcode Solutions
 | [1922-count-good-numbers](https://github.com/enterayush/LeetcodeSolve/tree/master/1922-count-good-numbers) |
 | [1925-count-square-sum-triples](https://github.com/enterayush/LeetcodeSolve/tree/master/1925-count-square-sum-triples) |
 | [1927-sum-game](https://github.com/enterayush/LeetcodeSolve/tree/master/1927-sum-game) |
+| [1952-three-divisors](https://github.com/enterayush/LeetcodeSolve/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/enterayush/LeetcodeSolve/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/enterayush/LeetcodeSolve/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/enterayush/LeetcodeSolve/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
@@ -431,6 +432,7 @@ Leetcode Solutions
 | ------- |
 | [0204-count-primes](https://github.com/enterayush/LeetcodeSolve/tree/master/0204-count-primes) |
 | [1925-count-square-sum-triples](https://github.com/enterayush/LeetcodeSolve/tree/master/1925-count-square-sum-triples) |
+| [1952-three-divisors](https://github.com/enterayush/LeetcodeSolve/tree/master/1952-three-divisors) |
 | [1995-count-special-quadruplets](https://github.com/enterayush/LeetcodeSolve/tree/master/1995-count-special-quadruplets) |
 | [2367-number-of-arithmetic-triplets](https://github.com/enterayush/LeetcodeSolve/tree/master/2367-number-of-arithmetic-triplets) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/enterayush/LeetcodeSolve/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
@@ -444,6 +446,7 @@ Leetcode Solutions
 | ------- |
 | [0204-count-primes](https://github.com/enterayush/LeetcodeSolve/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/enterayush/LeetcodeSolve/tree/master/0258-add-digits) |
+| [1952-three-divisors](https://github.com/enterayush/LeetcodeSolve/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/enterayush/LeetcodeSolve/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/enterayush/LeetcodeSolve/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Counting
@@ -862,4 +865,12 @@ Leetcode Solutions
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/enterayush/LeetcodeSolve/tree/master/0098-validate-binary-search-tree) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/enterayush/LeetcodeSolve/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/enterayush/LeetcodeSolve/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
