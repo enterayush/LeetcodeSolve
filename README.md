@@ -272,6 +272,7 @@ Leetcode Solutions
 | [1202-smallest-string-with-swaps](https://github.com/enterayush/LeetcodeSolve/tree/master/1202-smallest-string-with-swaps) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/enterayush/LeetcodeSolve/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1678-goal-parser-interpretation](https://github.com/enterayush/LeetcodeSolve/tree/master/1678-goal-parser-interpretation) |
+| [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/enterayush/LeetcodeSolve/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/enterayush/LeetcodeSolve/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/enterayush/LeetcodeSolve/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/enterayush/LeetcodeSolve/tree/master/1927-sum-game) |
