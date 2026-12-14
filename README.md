@@ -88,6 +88,7 @@ Leetcode Solutions
 | [1470-shuffle-the-array](https://github.com/enterayush/LeetcodeSolve/tree/master/1470-shuffle-the-array) |
 | [1539-kth-missing-positive-number](https://github.com/enterayush/LeetcodeSolve/tree/master/1539-kth-missing-positive-number) |
 | [1550-three-consecutive-odds](https://github.com/enterayush/LeetcodeSolve/tree/master/1550-three-consecutive-odds) |
+| [1572-matrix-diagonal-sum](https://github.com/enterayush/LeetcodeSolve/tree/master/1572-matrix-diagonal-sum) |
 | [1748-sum-of-unique-elements](https://github.com/enterayush/LeetcodeSolve/tree/master/1748-sum-of-unique-elements) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/enterayush/LeetcodeSolve/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/enterayush/LeetcodeSolve/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -584,6 +585,7 @@ Leetcode Solutions
 | [0867-transpose-matrix](https://github.com/enterayush/LeetcodeSolve/tree/master/0867-transpose-matrix) |
 | [0931-minimum-falling-path-sum](https://github.com/enterayush/LeetcodeSolve/tree/master/0931-minimum-falling-path-sum) |
 | [1267-count-servers-that-communicate](https://github.com/enterayush/LeetcodeSolve/tree/master/1267-count-servers-that-communicate) |
+| [1572-matrix-diagonal-sum](https://github.com/enterayush/LeetcodeSolve/tree/master/1572-matrix-diagonal-sum) |
 | [3665-twisted-mirror-path-count](https://github.com/enterayush/LeetcodeSolve/tree/master/3665-twisted-mirror-path-count) |
 ## Bit Manipulation
 |  |
