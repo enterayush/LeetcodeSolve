@@ -103,6 +103,7 @@ Leetcode Solutions
 | [2367-number-of-arithmetic-triplets](https://github.com/enterayush/LeetcodeSolve/tree/master/2367-number-of-arithmetic-triplets) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/enterayush/LeetcodeSolve/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/enterayush/LeetcodeSolve/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2614-prime-in-diagonal](https://github.com/enterayush/LeetcodeSolve/tree/master/2614-prime-in-diagonal) |
 | [2747-count-zero-request-servers](https://github.com/enterayush/LeetcodeSolve/tree/master/2747-count-zero-request-servers) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/enterayush/LeetcodeSolve/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/enterayush/LeetcodeSolve/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -219,6 +220,7 @@ Leetcode Solutions
 | [2235-add-two-integers](https://github.com/enterayush/LeetcodeSolve/tree/master/2235-add-two-integers) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/enterayush/LeetcodeSolve/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/enterayush/LeetcodeSolve/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2614-prime-in-diagonal](https://github.com/enterayush/LeetcodeSolve/tree/master/2614-prime-in-diagonal) |
 | [2652-sum-multiples](https://github.com/enterayush/LeetcodeSolve/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/enterayush/LeetcodeSolve/tree/master/2769-find-the-maximum-achievable-number) |
 | [3024-type-of-triangle](https://github.com/enterayush/LeetcodeSolve/tree/master/3024-type-of-triangle) |
@@ -451,6 +453,7 @@ Leetcode Solutions
 | [0258-add-digits](https://github.com/enterayush/LeetcodeSolve/tree/master/0258-add-digits) |
 | [1952-three-divisors](https://github.com/enterayush/LeetcodeSolve/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/enterayush/LeetcodeSolve/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2614-prime-in-diagonal](https://github.com/enterayush/LeetcodeSolve/tree/master/2614-prime-in-diagonal) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/enterayush/LeetcodeSolve/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Counting
 |  |
@@ -586,6 +589,7 @@ Leetcode Solutions
 | [0931-minimum-falling-path-sum](https://github.com/enterayush/LeetcodeSolve/tree/master/0931-minimum-falling-path-sum) |
 | [1267-count-servers-that-communicate](https://github.com/enterayush/LeetcodeSolve/tree/master/1267-count-servers-that-communicate) |
 | [1572-matrix-diagonal-sum](https://github.com/enterayush/LeetcodeSolve/tree/master/1572-matrix-diagonal-sum) |
+| [2614-prime-in-diagonal](https://github.com/enterayush/LeetcodeSolve/tree/master/2614-prime-in-diagonal) |
 | [3665-twisted-mirror-path-count](https://github.com/enterayush/LeetcodeSolve/tree/master/3665-twisted-mirror-path-count) |
 ## Bit Manipulation
 |  |
