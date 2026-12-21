@@ -100,6 +100,7 @@ Leetcode Solutions
 | [2089-find-target-indices-after-sorting-array](https://github.com/enterayush/LeetcodeSolve/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/enterayush/LeetcodeSolve/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/enterayush/LeetcodeSolve/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/enterayush/LeetcodeSolve/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2256-minimum-average-difference](https://github.com/enterayush/LeetcodeSolve/tree/master/2256-minimum-average-difference) |
 | [2367-number-of-arithmetic-triplets](https://github.com/enterayush/LeetcodeSolve/tree/master/2367-number-of-arithmetic-triplets) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/enterayush/LeetcodeSolve/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -286,6 +287,7 @@ Leetcode Solutions
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/enterayush/LeetcodeSolve/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/enterayush/LeetcodeSolve/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/enterayush/LeetcodeSolve/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/enterayush/LeetcodeSolve/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/enterayush/LeetcodeSolve/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/enterayush/LeetcodeSolve/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3110-score-of-a-string](https://github.com/enterayush/LeetcodeSolve/tree/master/3110-score-of-a-string) |
@@ -783,6 +785,7 @@ Leetcode Solutions
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/enterayush/LeetcodeSolve/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/enterayush/LeetcodeSolve/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Geometry
 |  |
 | ------- |
