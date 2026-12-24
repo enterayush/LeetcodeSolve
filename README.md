@@ -198,6 +198,7 @@ Leetcode Solutions
 | [0258-add-digits](https://github.com/enterayush/LeetcodeSolve/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/enterayush/LeetcodeSolve/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/enterayush/LeetcodeSolve/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/enterayush/LeetcodeSolve/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/enterayush/LeetcodeSolve/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/enterayush/LeetcodeSolve/tree/master/0342-power-of-four) |
 | [0384-shuffle-an-array](https://github.com/enterayush/LeetcodeSolve/tree/master/0384-shuffle-an-array) |
@@ -480,6 +481,7 @@ Leetcode Solutions
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/enterayush/LeetcodeSolve/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/enterayush/LeetcodeSolve/tree/master/0319-bulb-switcher) |
 | [3577-count-the-number-of-computer-unlocking-permutations](https://github.com/enterayush/LeetcodeSolve/tree/master/3577-count-the-number-of-computer-unlocking-permutations) |
 ## Combinatorics
 |  |
