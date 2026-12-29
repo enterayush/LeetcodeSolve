@@ -212,6 +212,7 @@ Leetcode Solutions
 | [1352-product-of-the-last-k-numbers](https://github.com/enterayush/LeetcodeSolve/tree/master/1352-product-of-the-last-k-numbers) |
 | [1486-xor-operation-in-an-array](https://github.com/enterayush/LeetcodeSolve/tree/master/1486-xor-operation-in-an-array) |
 | [1510-stone-game-iv](https://github.com/enterayush/LeetcodeSolve/tree/master/1510-stone-game-iv) |
+| [1513-number-of-substrings-with-only-1s](https://github.com/enterayush/LeetcodeSolve/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/enterayush/LeetcodeSolve/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/enterayush/LeetcodeSolve/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1922-count-good-numbers](https://github.com/enterayush/LeetcodeSolve/tree/master/1922-count-good-numbers) |
@@ -278,6 +279,7 @@ Leetcode Solutions
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/enterayush/LeetcodeSolve/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/enterayush/LeetcodeSolve/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/enterayush/LeetcodeSolve/tree/master/1202-smallest-string-with-swaps) |
+| [1513-number-of-substrings-with-only-1s](https://github.com/enterayush/LeetcodeSolve/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/enterayush/LeetcodeSolve/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1678-goal-parser-interpretation](https://github.com/enterayush/LeetcodeSolve/tree/master/1678-goal-parser-interpretation) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/enterayush/LeetcodeSolve/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
