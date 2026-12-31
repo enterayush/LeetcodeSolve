@@ -291,6 +291,7 @@ Leetcode Solutions
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/enterayush/LeetcodeSolve/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/enterayush/LeetcodeSolve/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/enterayush/LeetcodeSolve/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/enterayush/LeetcodeSolve/tree/master/2414-length-of-the-longest-alphabetical-continuous-substring) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/enterayush/LeetcodeSolve/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/enterayush/LeetcodeSolve/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3110-score-of-a-string](https://github.com/enterayush/LeetcodeSolve/tree/master/3110-score-of-a-string) |
